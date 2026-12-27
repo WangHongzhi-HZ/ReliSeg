@@ -172,3 +172,4 @@ For questions or issues:
 **Status**: 🚧 Active Development
 
 **Latest Version**: 0.1.0 (October 2025)
+# ReliSeg
