@@ -1,0 +1,90 @@
+# Multi-task Boundary DETR Configuration (Expanded 72 ID + 18 OOD Benchmark)
+# Identical hyperparameters to configs/experiments/evaluation.yaml (no dataset-specific tuning)
+
+experiment_name: multi_task_detr_expanded
+
+model:
+  architecture: "boundary_detr"
+  vocab_size: 2048
+  token_embed_dim: 600
+  num_dino_frames: 9
+  prediction_window_size: 18
+  use_proprio: true
+  use_dino: true
+  visual_hidden_dim: 256
+  visual_dropout: 0.139
+  cross_modal_dim: 512
+  attention_dropout: 0.090
+  num_attention_heads: 8
+  d_model: 512
+  num_encoder_layers: 6
+  num_decoder_layers: 6
+  num_boundary_queries: 9
+  detr_dropout: 0.298
+  detr_feedforward_dim: 2048
+  transformer_dropout: 0.190711
+  embedding_dropout: 0.18593
+
+data:
+  meta_dir: ./full_dataset
+  train_task_ids: [327, 351, 354, 356, 357, 358, 359, 360, 362, 366, 369, 372, 374, 375, 376, 377, 378, 384, 385, 389, 390, 398, 414, 425, 431, 440, 446, 453, 462, 465, 470, 478, 485, 491, 498, 504, 507, 511, 520, 524, 529, 534, 540, 544, 548, 555, 561, 568, 574, 582, 589, 593, 598, 603, 609, 619, 666, 677, 683, 694, 707, 711, 716, 722, 729, 737, 741, 751, 765, 779, 783, 790]
+  eval_task_ids: [327, 351, 354, 356, 357, 358, 359, 360, 362, 366, 369, 372, 374, 375, 376, 377, 378, 384, 385, 389, 390, 398, 414, 425, 431, 440, 446, 453, 462, 465, 470, 478, 485, 491, 498, 504, 507, 511, 520, 524, 529, 534, 540, 544, 548, 555, 561, 568, 574, 582, 589, 593, 598, 603, 609, 619, 666, 677, 683, 694, 707, 711, 716, 722, 729, 737, 741, 751, 765, 779, 783, 790]
+  cache_dir: ./cache
+  window_size: 18
+  stride: 1
+  fps: 2.0
+  action_dim: 14
+  num_dino_frames: 9
+  batch_size: 1024
+  num_workers: 16
+  pin_memory: true
+  vocab_size: 2048
+  target_format: "set_based"
+  ray_num_workers: 4
+  max_samples: null
+
+training:
+  num_epochs: 2000
+  learning_rate: 0.000415
+  weight_decay: 0.000497
+  optimizer: adamw
+  warmup_steps: 1000
+  warmup_start_lr: 0.0000001
+  scheduler: cosine
+  min_lr: 0.000001
+  loss_type: "set_criterion"
+  loss_position_weight: 5.12
+  loss_confidence_weight: 2.06
+  loss_eos_coef: 0.093
+  use_focal_loss: false
+  loss_focal_alpha: 0.25
+  loss_focal_gamma: 2.0
+  matcher_cost_position: 9.45
+  matcher_cost_confidence: 2.70
+  confidence_threshold: 0.5
+  metric_tolerances: [1.0, 2.0, 3.0, 4.0, 5.0, 6.0]
+  confidence_thresholds_for_map: [0.3, 0.4, 0.5]
+  gradient_clip_val: 0.230
+  gradient_clip_type: "norm"
+  gradient_accumulation_steps: 4
+  use_amp: true
+  checkpoint_dir: ./checkpoints/multi_task_detr_expanded
+  save_every: 10
+  save_best_only: true
+  monitor_metric: "val/f1"
+  early_stopping: true
+  patience: 10
+  log_every: 10
+  log_plots_every: 5
+  num_plots: 3
+  device: auto
+  seed: 42
+
+wandb:
+  enabled: false
+  project: task-segmentation
+  name: multi_task_detr_expanded
+  tags: [multi_task, detr, expanded]
+  notes: "Expanded 72-task baseline RoboSegNet"
+  mode: disabled
+  log_model: false

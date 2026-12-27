@@ -22,6 +22,11 @@ import os
 # Suppress warnings
 warnings.filterwarnings("ignore", category=UserWarning)
 
+DEFAULT_DINO_MODEL = os.environ.get(
+    "ROBOSEG_DINO_MODEL",
+    "facebook/dinov3-vitl16-pretrain-lvd1689m",
+)
+
 
 @ray.remote(num_cpus = 0.1, num_gpus=0.05)  # Allocate partial GPU per task
 class TrajectoryProcessor:
@@ -31,7 +36,7 @@ class TrajectoryProcessor:
         self,
         extract_dino: bool = True,
         extract_frames: bool = False,
-        dino_model_name: str = 'facebook/dinov3-vitl16-pretrain-lvd1689m',
+        dino_model_name: str = DEFAULT_DINO_MODEL,
         target_fps: float = 5.0,
         device: str = None,
         frames_dir: str = None

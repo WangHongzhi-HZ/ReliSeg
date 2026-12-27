@@ -40,7 +40,7 @@ model:
 
 data:
   # Multi-task configuration
-  meta_dir: /shared/projects/agibot/full_dataset/
+  meta_dir: ./full_dataset
   # train_task_ids: [327, 352, 354, 356, 357, 358, 359, 360, 365, 366, 367, 368, 372, 374, 375, 376, 377, 378, 380, 384, 385, 389, 390]
   # eval_task_ids: [327, 352, 354, 356, 357, 358, 359, 360, 365, 366, 367, 368, 372, 374, 375, 376, 377, 378, 380, 384, 385, 389, 390]
   train_task_ids: [374, 398, 327, 385, 389, 376, 375, 357, 358, 356, 354, 360, 372, 359, 378, 390, 377, 384]
@@ -130,7 +130,7 @@ training:
   # Metrics (for evaluation)
   confidence_threshold: 0.5  # Threshold for filtering predictions
   # boundary_tolerance: 2.0  # Tolerance in frames for matching (±2 frames)
-  metric_tolerances: [1.0, 2.0, 3.0]
+  metric_tolerances: [1.0, 2.0, 3.0, 4.0, 5.0, 6.0]
   # mAP computation settings
   confidence_thresholds_for_map: [0.3, 0.4, 0.5]
 

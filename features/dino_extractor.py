@@ -5,6 +5,7 @@ with both single-process and Ray-parallelized implementations for efficient
 batch processing across multiple GPUs.
 """
 
+import os
 from typing import List, Dict, Optional, Set
 from pathlib import Path
 import numpy as np
@@ -17,7 +18,10 @@ from tqdm import tqdm
 
 
 # Model configuration
-DINO_MODEL_NAME = "facebook/dinov3-vitl16-pretrain-lvd1689m"
+DINO_MODEL_NAME = os.environ.get(
+    "ROBOSEG_DINO_MODEL",
+    "facebook/dinov3-vitl16-pretrain-lvd1689m",
+)
 DEFAULT_BATCH_SIZE = 256
 DEFAULT_FEATURE_DIM = 1024
 

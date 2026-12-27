@@ -120,7 +120,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         '--data-dir',
         type=str,
-        default='/home/syx/ucsf/agibot_full_data/extracted',
+        default='./agibot_full_data',
         help='Root directory containing trajectory data'
     )
 
@@ -219,7 +219,10 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         '--dino-model',
         type=str,
-        default='facebook/dinov3-vitl16-pretrain-lvd1689m',
+        default=os.environ.get(
+            "ROBOSEG_DINO_MODEL",
+            'facebook/dinov3-vitl16-pretrain-lvd1689m',
+        ),
         help='DINO model variant to use (HuggingFace model name)'
     )
 

@@ -39,6 +39,11 @@ import ray
 from .base_dataset import TrajectoryData, SegmentAnnotation
 from .agibot_dataset import AgiBotWorldDataset
 
+DEFAULT_DINO_MODEL = os.environ.get(
+    "ROBOSEG_DINO_MODEL",
+    "facebook/dinov3-vitl16-pretrain-lvd1689m",
+)
+
 
 @dataclass
 class ProcessedTrajectory:
@@ -151,7 +156,7 @@ class DatasetBuilder:
         output_dir: Path,
         extract_dino: bool = True,
         extract_frames: bool = False,
-        dino_model: str = 'facebook/dinov3-vitl16-pretrain-lvd1689m',
+        dino_model: str = DEFAULT_DINO_MODEL,
         target_fps: float = 5.0,
         device: str = None,
         num_workers: int = None

@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 546" width="1120" height="546">
+  <defs><style>
+    .f { font-family: "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif; }
+    .t { font-size: 18px; font-weight: 700; fill: #0F172A; }
+    .sub { font-size: 12px; fill: #475569; }
+    .pt { font-size: 13.5px; font-weight: 700; fill: #1E293B; }
+    .ax { font-size: 11px; fill: #475569; }
+    .val { font-size: 10px; font-weight: 700; }
+    .leg { font-size: 11.5px; font-weight: 600; fill: #1E293B; }
+  </style></defs>
+  <rect x="0" y="0" width="1120" height="546" fill="#FFFFFF"/>
+  <text x="36" y="34" class="f t">15 个未见 OOD 任务的数据效率曲线（72 任务 EEF 预训练 → 目标新域）</text>
+  <text x="36" y="54" class="f sub">横轴：目标新域人工标注轨迹数量 K（0 = 开箱即用） · 纵轴：严格对齐 RoboSegNet 论文按任务平均指标</text>
+  <rect x="82" y="88" width="438" height="290" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="301.0" y="76" text-anchor="middle" class="f pt">边界定位 F1@2（1 秒容差）</text>
+  <line x1="82" y1="378.0" x2="520" y2="378.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="74" y="382.0" text-anchor="end" class="f ax">0.05</text>
+  <line x1="82" y1="305.5" x2="520" y2="305.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="74" y="309.5" text-anchor="end" class="f ax">0.21</text>
+  <line x1="82" y1="233.0" x2="520" y2="233.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="74" y="237.0" text-anchor="end" class="f ax">0.37</text>
+  <line x1="82" y1="160.5" x2="520" y2="160.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="74" y="164.5" text-anchor="end" class="f ax">0.54</text>
+  <line x1="82" y1="88.0" x2="520" y2="88.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="74" y="92.0" text-anchor="end" class="f ax">0.70</text>
+  <line x1="108.0" y1="88" x2="108.0" y2="378" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="108.0" y="394" text-anchor="middle" class="f ax">0</text>
+  <text x="108.0" y="407" text-anchor="middle" class="f ax">(0-Shot)</text>
+  <line x1="185.2" y1="88" x2="185.2" y2="378" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="185.2" y="394" text-anchor="middle" class="f ax">5</text>
+  <line x1="262.4" y1="88" x2="262.4" y2="378" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="262.4" y="394" text-anchor="middle" class="f ax">10</text>
+  <line x1="339.6" y1="88" x2="339.6" y2="378" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="339.6" y="394" text-anchor="middle" class="f ax">20</text>
+  <line x1="416.8" y1="88" x2="416.8" y2="378" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="416.8" y="394" text-anchor="middle" class="f ax">50</text>
+  <line x1="494.0" y1="88" x2="494.0" y2="378" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="494.0" y="394" text-anchor="middle" class="f ax">240</text>
+  <text x="494.0" y="407" text-anchor="middle" class="f ax">(Full)</text>
+  <text x="301.0" y="424" text-anchor="middle" class="f ax" font-weight="700">目标新域人工标注轨迹数 K</text>
+  <path d="M 108.0 342.8 L 185.2 317.0 L 262.4 295.7 L 339.6 286.4 L 416.8 276.7 L 494.0 256.6" fill="none" stroke="#94A3B8" stroke-width="2.0" stroke-dasharray="6 4"/>
+  <rect x="104.2" y="339.0" width="7.6" height="7.6" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="181.4" y="313.2" width="7.6" height="7.6" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="258.6" y="291.9" width="7.6" height="7.6" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="335.8" y="282.6" width="7.6" height="7.6" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="413.0" y="272.9" width="7.6" height="7.6" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="490.2" y="252.8" width="7.6" height="7.6" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <path d="M 108.0 262.4 L 185.2 272.0 L 262.4 268.5 L 339.6 261.2 L 416.8 242.1 L 494.0 233.0" fill="none" stroke="#2563EB" stroke-width="2.0"/>
+  <polygon points="108.0,257.6 112.8,266.2 103.2,266.2" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="185.2,267.2 190.0,275.8 180.4,275.8" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="262.4,263.7 267.2,272.3 257.6,272.3" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="339.6,256.4 344.4,265.0 334.8,265.0" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="416.8,237.3 421.6,245.9 412.0,245.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="494.0,228.2 498.8,236.8 489.2,236.8" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <path d="M 108.0 239.1 L 185.2 239.1 L 262.4 201.1 L 339.6 192.5 L 416.8 207.0 L 494.0 151.8" fill="none" stroke="#0D9488" stroke-width="2.0"/>
+  <rect x="104.2" y="235.3" width="7.6" height="7.6" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="181.4" y="235.3" width="7.6" height="7.6" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="258.6" y="197.3" width="7.6" height="7.6" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="335.8" y="188.7" width="7.6" height="7.6" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="413.0" y="203.2" width="7.6" height="7.6" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="490.2" y="148.0" width="7.6" height="7.6" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.2"/>
+  <path d="M 108.0 204.9 L 185.2 210.9 L 262.4 215.7 L 339.6 204.6 L 416.8 165.4 L 494.0 151.0" fill="none" stroke="#7C3AED" stroke-width="2.0" stroke-dasharray="5 3"/>
+  <circle cx="108.0" cy="204.9" r="4.3" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="185.2" cy="210.9" r="4.3" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="262.4" cy="215.7" r="4.3" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="339.6" cy="204.6" r="4.3" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="416.8" cy="165.4" r="4.3" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="494.0" cy="151.0" r="4.3" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+  <path d="M 108.0 182.3 L 185.2 182.3 L 262.4 168.7 L 339.6 170.0 L 416.8 147.4 L 494.0 127.7" fill="none" stroke="#EA580C" stroke-width="2.2" stroke-dasharray="6 3"/>
+  <circle cx="108.0" cy="182.3" r="4.3" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="185.2" cy="182.3" r="4.3" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="262.4" cy="168.7" r="4.3" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="339.6" cy="170.0" r="4.3" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="416.8" cy="147.4" r="4.3" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="494.0" cy="127.7" r="4.3" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.2"/>
+  <path d="M 108.0 182.3 L 185.2 166.9 L 262.4 157.8 L 339.6 163.8 L 416.8 154.3 L 494.0 127.7" fill="none" stroke="#DC2626" stroke-width="3.0"/>
+  <polygon points="108.0,177.1 113.2,182.3 108.0,187.5 102.8,182.3" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="185.2,161.7 190.4,166.9 185.2,172.1 180.0,166.9" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="262.4,152.6 267.6,157.8 262.4,163.0 257.2,157.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="339.6,158.6 344.8,163.8 339.6,169.0 334.4,163.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="416.8,149.1 422.0,154.3 416.8,159.5 411.6,154.3" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="494.0,122.5 499.2,127.7 494.0,132.9 488.8,127.7" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="494.0" y="117.7" text-anchor="middle" class="f val" fill="#DC2626">0.611</text>
+  <text x="262.4" y="147.8" text-anchor="middle" class="f val" fill="#DC2626">0.543</text>
+  <text x="108.0" y="172.3" text-anchor="middle" class="f val" fill="#DC2626">0.489</text>
+  <text x="494.0" y="141.0" text-anchor="middle" class="f val" fill="#7C3AED">0.559</text>
+  <text x="494.0" y="166.8" text-anchor="middle" class="f val" fill="#0D9488">0.557</text>
+  <text x="108.0" y="194.9" text-anchor="middle" class="f val" fill="#7C3AED">0.438</text>
+  <text x="494.0" y="223.0" text-anchor="middle" class="f val" fill="#2563EB">0.375</text>
+  <text x="108.0" y="229.1" text-anchor="middle" class="f val" fill="#0D9488">0.361</text>
+  <text x="108.0" y="252.4" text-anchor="middle" class="f val" fill="#2563EB">0.309</text>
+  <rect x="618" y="88" width="438" height="290" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="837.0" y="76" text-anchor="middle" class="f pt">片段级 Seg-F1@50（论文标准协议）</text>
+  <line x1="618" y1="378.0" x2="1056" y2="378.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="610" y="382.0" text-anchor="end" class="f ax">0.20</text>
+  <line x1="618" y1="305.5" x2="1056" y2="305.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="610" y="309.5" text-anchor="end" class="f ax">0.39</text>
+  <line x1="618" y1="233.0" x2="1056" y2="233.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="610" y="237.0" text-anchor="end" class="f ax">0.57</text>
+  <line x1="618" y1="160.5" x2="1056" y2="160.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="610" y="164.5" text-anchor="end" class="f ax">0.76</text>
+  <line x1="618" y1="88.0" x2="1056" y2="88.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="610" y="92.0" text-anchor="end" class="f ax">0.95</text>
+  <line x1="644.0" y1="88" x2="644.0" y2="378" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="644.0" y="394" text-anchor="middle" class="f ax">0</text>
+  <text x="644.0" y="407" text-anchor="middle" class="f ax">(0-Shot)</text>
+  <line x1="721.2" y1="88" x2="721.2" y2="378" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="721.2" y="394" text-anchor="middle" class="f ax">5</text>
+  <line x1="798.4" y1="88" x2="798.4" y2="378" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="798.4" y="394" text-anchor="middle" class="f ax">10</text>
+  <line x1="875.6" y1="88" x2="875.6" y2="378" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="875.6" y="394" text-anchor="middle" class="f ax">20</text>
+  <line x1="952.8" y1="88" x2="952.8" y2="378" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="952.8" y="394" text-anchor="middle" class="f ax">50</text>
+  <line x1="1030.0" y1="88" x2="1030.0" y2="378" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="1030.0" y="394" text-anchor="middle" class="f ax">240</text>
+  <text x="1030.0" y="407" text-anchor="middle" class="f ax">(Full)</text>
+  <text x="837.0" y="424" text-anchor="middle" class="f ax" font-weight="700">目标新域人工标注轨迹数 K</text>
+  <path d="M 644.0 254.0 L 721.2 215.9 L 798.4 291.7 L 875.6 359.7 L 952.8 301.5 L 1030.0 244.4" fill="none" stroke="#94A3B8" stroke-width="2.0" stroke-dasharray="6 4"/>
+  <rect x="640.2" y="250.2" width="7.6" height="7.6" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="717.4" y="212.1" width="7.6" height="7.6" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="794.6" y="287.9" width="7.6" height="7.6" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="871.8" y="355.9" width="7.6" height="7.6" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="949.0" y="297.7" width="7.6" height="7.6" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="1026.2" y="240.6" width="7.6" height="7.6" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <path d="M 644.0 195.3 L 721.2 259.8 L 798.4 276.5 L 875.6 241.3 L 952.8 211.4 L 1030.0 220.5" fill="none" stroke="#2563EB" stroke-width="2.0"/>
+  <polygon points="644.0,190.5 648.8,199.1 639.2,199.1" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="721.2,255.0 726.0,263.6 716.4,263.6" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="798.4,271.7 803.2,280.3 793.6,280.3" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="875.6,236.5 880.4,245.1 870.8,245.1" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="952.8,206.6 957.6,215.2 948.0,215.2" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="1030.0,215.7 1034.8,224.3 1025.2,224.3" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <path d="M 644.0 154.3 L 721.2 154.3 L 798.4 149.4 L 875.6 142.4 L 952.8 143.2 L 1030.0 127.7" fill="none" stroke="#0D9488" stroke-width="2.0"/>
+  <rect x="640.2" y="150.5" width="7.6" height="7.6" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="717.4" y="150.5" width="7.6" height="7.6" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="794.6" y="145.6" width="7.6" height="7.6" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="871.8" y="138.6" width="7.6" height="7.6" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="949.0" y="139.4" width="7.6" height="7.6" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="1026.2" y="123.9" width="7.6" height="7.6" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.2"/>
+  <path d="M 644.0 157.4 L 721.2 157.8 L 798.4 153.0 L 875.6 149.0 L 952.8 137.7 L 1030.0 130.2" fill="none" stroke="#7C3AED" stroke-width="2.0" stroke-dasharray="5 3"/>
+  <circle cx="644.0" cy="157.4" r="4.3" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="721.2" cy="157.8" r="4.3" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="798.4" cy="153.0" r="4.3" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="875.6" cy="149.0" r="4.3" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="952.8" cy="137.7" r="4.3" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="1030.0" cy="130.2" r="4.3" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+  <path d="M 644.0 154.0 L 721.2 154.0 L 798.4 145.1 L 875.6 142.4 L 952.8 134.3 L 1030.0 126.8" fill="none" stroke="#EA580C" stroke-width="2.2" stroke-dasharray="6 3"/>
+  <circle cx="644.0" cy="154.0" r="4.3" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="721.2" cy="154.0" r="4.3" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="798.4" cy="145.1" r="4.3" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="875.6" cy="142.4" r="4.3" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="952.8" cy="134.3" r="4.3" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="1030.0" cy="126.8" r="4.3" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.2"/>
+  <path d="M 644.0 154.0 L 721.2 148.2 L 798.4 143.7 L 875.6 140.1 L 952.8 132.3 L 1030.0 126.8" fill="none" stroke="#DC2626" stroke-width="3.0"/>
+  <polygon points="644.0,148.8 649.2,154.0 644.0,159.2 638.8,154.0" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="721.2,143.0 726.4,148.2 721.2,153.4 716.0,148.2" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="798.4,138.5 803.6,143.7 798.4,148.9 793.2,143.7" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="875.6,134.9 880.8,140.1 875.6,145.3 870.4,140.1" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="952.8,127.1 958.0,132.3 952.8,137.5 947.6,132.3" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="1030.0,121.6 1035.2,126.8 1030.0,132.0 1024.8,126.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="1030.0" y="116.8" text-anchor="middle" class="f val" fill="#DC2626">0.850</text>
+  <text x="798.4" y="133.7" text-anchor="middle" class="f val" fill="#DC2626">0.806</text>
+  <text x="644.0" y="144.0" text-anchor="middle" class="f val" fill="#DC2626">0.779</text>
+  <text x="1030.0" y="142.7" text-anchor="middle" class="f val" fill="#0D9488">0.847</text>
+  <text x="1030.0" y="158.2" text-anchor="middle" class="f val" fill="#7C3AED">0.841</text>
+  <text x="644.0" y="169.3" text-anchor="middle" class="f val" fill="#0D9488">0.779</text>
+  <text x="644.0" y="185.4" text-anchor="middle" class="f val" fill="#7C3AED">0.770</text>
+  <text x="644.0" y="210.3" text-anchor="middle" class="f val" fill="#2563EB">0.672</text>
+  <text x="1030.0" y="210.5" text-anchor="middle" class="f val" fill="#2563EB">0.607</text>
+  <line x1="120" y1="452" x2="144" y2="452" stroke="#94A3B8" stroke-width="2.6" stroke-dasharray="6 4"/>
+  <text x="150" y="456" class="f leg">RoboSegNet-EEF (56M, 从零训练)</text>
+  <line x1="600" y1="452" x2="624" y2="452" stroke="#2563EB" stroke-width="2.6"/>
+  <text x="630" y="456" class="f leg">RoboSegNet-EEF (56M, 预训练微调)</text>
+  <line x1="120" y1="478" x2="144" y2="478" stroke="#0D9488" stroke-width="2.6"/>
+  <text x="150" y="482" class="f leg">FACT (10.6M, CVPR'24 预训练微调)</text>
+  <line x1="600" y1="478" x2="624" y2="478" stroke="#7C3AED" stroke-width="2.6" stroke-dasharray="5 3"/>
+  <text x="630" y="482" class="f leg">DTR-DETR v4 (58.2M, 随机 K-Shot 专科微调)</text>
+  <line x1="120" y1="504" x2="144" y2="504" stroke="#EA580C" stroke-width="2.6" stroke-dasharray="6 3"/>
+  <text x="150" y="508" class="f leg">DTR-FACT v5 (12.7M) (随机 K-Shot 专科微调对照)</text>
+  <line x1="600" y1="504" x2="624" y2="504" stroke="#DC2626" stroke-width="2.6"/>
+  <text x="630" y="508" class="f leg">DTR-FACT v5 (12.7M) (统一闭环：多样主动+共识自训练) [本文最优]</text>
+</svg>

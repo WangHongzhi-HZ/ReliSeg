@@ -1,0 +1,94 @@
+# Diagnose-then-Repair (DTR-RoboSegNet) Expanded 72 ID + 18 OOD Benchmark
+# Identical hyperparameters to configs/experiments/diagnose_repair.yaml (no dataset-specific tuning)
+
+experiment_name: diagnose_repair_expanded
+
+data:
+  meta_dir: ./full_dataset
+  train_task_ids: [327, 351, 354, 356, 357, 358, 359, 360, 362, 366, 369, 372, 374, 375, 376, 377, 378, 384, 385, 389, 390, 398, 414, 425, 431, 440, 446, 453, 462, 465, 470, 478, 485, 491, 498, 504, 507, 511, 520, 524, 529, 534, 540, 544, 548, 555, 561, 568, 574, 582, 589, 593, 598, 603, 609, 619, 666, 677, 683, 694, 707, 711, 716, 722, 729, 737, 741, 751, 765, 779, 783, 790]
+  eval_task_ids: [327, 351, 354, 356, 357, 358, 359, 360, 362, 366, 369, 372, 374, 375, 376, 377, 378, 384, 385, 389, 390, 398, 414, 425, 431, 440, 446, 453, 462, 465, 470, 478, 485, 491, 498, 504, 507, 511, 520, 524, 529, 534, 540, 544, 548, 555, 561, 568, 574, 582, 589, 593, 598, 603, 609, 619, 666, 677, 683, 694, 707, 711, 716, 722, 729, 737, 741, 751, 765, 779, 783, 790]
+  ood_task_ids: [352, 380, 392, 410, 424, 445, 468, 492, 510, 533, 550, 575, 599, 664, 695, 725, 761, 787]
+  window_size: 18
+  stride: 1
+  fps: 2.0
+  action_dim: 14
+  num_dino_frames: 9
+  vocab_size: 2048
+  label_smoother_type: gaussian
+  label_smoother_sigma: 5.0
+  label_smoother_peak_value: 1.0
+  batch_size: 512
+  num_workers: 0
+
+model:
+  vocab_size: 2048
+  token_embed_dim: 600
+  num_dino_frames: 9
+  prediction_window_size: 18
+  visual_hidden_dim: 256
+  visual_dropout: 0.139
+  cross_modal_dim: 512
+  attention_dropout: 0.090
+  num_attention_heads: 8
+  d_model: 512
+  num_encoder_layers: 6
+  num_decoder_layers: 6
+  num_boundary_queries: 9
+  detr_dropout: 0.298
+  detr_feedforward_dim: 2048
+  transformer_dropout: 0.190711
+  embedding_dropout: 0.18593
+  temp_reliability_alpha: 5.0
+  contrastive_dim: 128
+  contrastive_temperature: 0.15
+  vis_corrupt_prob: 0.25
+  kin_corrupt_prob: 0.25
+  specialist_dim: 128
+  specialist_dropout: 0.15
+  zoom_patch_len: 121
+  zoom_half_width_sec: 2.0
+  window_duration_sec: 9.0
+  max_pos_delta: 0.25
+  candidate_conf_threshold: 0.05
+  vis_fallback_threshold: 0.25
+  proposal_recovery_conf: 0.65
+  proposal_recovery_min_dist: 0.111
+  stage2_pos_jitter_std: 0.03
+  stage2_logit_jitter_std: 0.50
+
+training:
+  seed: 42
+  use_amp: true
+  gradient_clip_val: 0.23
+  stage1_epochs: 100
+  stage1_patience: 15
+  stage1_lr: 0.000415
+  stage1_weight_decay: 0.0005
+  stage1_warmup_epochs: 5
+  stage1_grad_accum: 2
+  stage2_epochs: 50
+  stage2_patience: 10
+  stage2_lr: 0.0003
+  stage2_weight_decay: 0.01
+  stage2_warmup_epochs: 3
+  stage2_specialist_dropout: 0.25
+  stage2_vis_corrupt_prob: 0.20
+  stage2_kin_corrupt_prob: 0.20
+  loss_position_weight: 5.12
+  loss_confidence_weight: 2.06
+  loss_eos_coef_stage1: 0.093
+  loss_eos_coef_stage2: 0.45
+  matcher_cost_position: 9.45
+  matcher_cost_confidence: 2.70
+  laplace_weight: 0.35
+  temp_rank_weight: 0.50
+  reliability_weight: 0.50
+  contrastive_weight: 0.15
+  vis_aux_weight: 0.25
+  specialist_aux_weight: 0.25
+  proprio_standalone_weight: 0.50
+  delta_reg_weight: 0.05
+  confidence_threshold: 0.5
+  metric_tolerances: [1.0, 2.0, 3.0, 4.0, 5.0, 6.0]
+  confidence_thresholds_for_map: [0.3, 0.4, 0.5]
+  checkpoint_dir: ./checkpoints/diagnose_repair_expanded

@@ -1,0 +1,427 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1620 1100" width="1620" height="1100">
+  <defs>
+    <style>
+      .font { font-family: "Noto Sans CJK SC", "Noto Sans CJK HK", "Microsoft YaHei", "PingFang SC", "Helvetica Neue", Arial, sans-serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #475569; }
+      .sec-title { font-size: 14px; font-weight: 700; fill: #0F172A; }
+      .box-title { font-size: 13px; font-weight: 700; fill: #0F172A; }
+      .box-sub { font-size: 11.5px; font-weight: 600; fill: #334155; }
+      .body { font-size: 11px; font-weight: 400; fill: #334155; }
+      .body-sm { font-size: 10.5px; font-weight: 400; fill: #475569; }
+      .mono { font-family: "DejaVu Sans Mono", "Consolas", monospace; font-size: 9.6px; font-weight: 600; fill: #1E293B; }
+      .badge-new-txt { font-size: 10px; font-weight: 700; fill: #DC2626; }
+      .badge-tag-txt { font-size: 10px; font-weight: 700; fill: #5B21B6; }
+      .badge-teal-txt { font-size: 10px; font-weight: 700; fill: #0F766E; }
+      .white-title { font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .white-body { font-size: 11px; font-weight: 400; fill: #E0E7FF; }
+      .bus-label { font-size: 10px; font-weight: 700; }
+    </style>
+
+    <filter id="shadow" x="-3%" y="-3%" width="106%" height="108%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1620" height="1100" fill="#FFFFFF"/>
+
+  <!-- Header -->
+  <text x="28" y="36" class="font title">DTR-FACT 架构图：时序解耦驱动的跨本体少样本自动标注框架</text>
+  <text x="28" y="57" class="font subtitle">无 FAST 双向 FACT 诊断主干 (10.83M) · 四维时序解耦轻量专科 (1.82M, 14.4%) · 对称模态仲裁 · 多样主动 + 双阶段共识自训练统一闭环</text>
+
+  <!-- Legend Pills -->
+  <g transform="translate(1035, 22)">
+    <rect x="0" y="0" width="128" height="24" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.2"/>
+    <text x="64" y="16" text-anchor="middle" class="font badge-teal-txt">Stage-1 冻结主干 10.8M</text>
+
+    <rect x="138" y="0" width="142" height="24" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.2"/>
+    <text x="209" y="16" text-anchor="middle" class="font badge-tag-txt">Stage-2 解耦专科 1.82M</text>
+
+    <rect x="290" y="0" width="132" height="24" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.2"/>
+    <text x="356" y="16" text-anchor="middle" class="font badge-new-txt">统一闭环升级 (总 12.6M)</text>
+
+    <rect x="432" y="0" width="126" height="24" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+    <text x="495" y="16" text-anchor="middle" class="font" style="font-size:10px;font-weight:700;fill:#1D4ED8">较原 DETR 轻 4.6 倍</text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- SECTION A: END-TO-END INFERENCE, 4D DIAGNOSIS & DISENTANGLED REPAIR     -->
+  <!-- ======================================================================= -->
+  <rect x="24" y="72" width="1572" height="672" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="40" y="96" class="font sec-title">A. 端到端单窗推理、4D 双重可靠性诊断与时序解耦条件修复管线（9 秒滑窗，严格对齐 RoboSegNet 论文评测）</text>
+
+  <!-- Column 0: Inputs (x=38..286, w=248) -->
+  <text x="44" y="122" class="font box-title">0. 跨本体通用输入层</text>
+  <rect x="172" y="109" width="76" height="17" rx="8.5" fill="#CCFBF1" stroke="#0D9488" stroke-width="1"/>
+  <text x="210" y="121" text-anchor="middle" class="font badge-teal-txt">免 FAST DCT</text>
+
+  <!-- Visual Input Card -->
+  <rect x="38" y="132" width="248" height="128" rx="9" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="52" y="153" class="font box-title">RGB 视频流（9 秒滑窗）</text>
+  <text x="52" y="170" class="font body-sm">冻结 DINOv3 视觉编码器（无任务微调）</text>
+  <rect x="50" y="182" width="224" height="66" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="60" y="200" class="font box-sub" style="fill:#1D4ED8">2 Hz 密视觉特征（Stage-1/2 共享）</text>
+  <text x="60" y="218" class="font body-sm" style="font-weight:600;fill:#1E293B">Shape: 18 x 1024D（每帧 0.5 秒）</text>
+  <text x="60" y="236" class="font body-sm">同时用于 DINO 球面原型 OOD 距离计算</text>
+
+  <!-- Proprio Input Card -->
+  <rect x="38" y="274" width="248" height="398" rx="9" fill="#FFFFFF" stroke="#10B981" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="52" y="295" class="font box-title">任意单/双臂 EEF 6D 位姿 + 夹爪</text>
+  <text x="52" y="312" class="font body-sm">30 Hz 原生连续流 · 打破 action_dim=14 限制</text>
+
+  <rect x="50" y="324" width="224" height="202" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="60" y="342" class="font box-sub" style="fill:#047857">30D 物理不变量连续流 (270 x 30D)</text>
+  <text x="60" y="361" class="font body">每臂 13D（自由度与坐标系无关）：</text>
+  <text x="60" y="378" class="font body-sm" style="fill:#1E293B">• 线速度 |v|, log|v|, d|v|/dt, |a|, |jerk|</text>
+  <text x="60" y="395" class="font body-sm" style="fill:#1E293B">• 角速度 |w|, d|w|/dt, 位移 |p-p0|, 停顿</text>
+  <text x="60" y="412" class="font body-sm" style="fill:#1E293B">• 夹爪 g in [0,1], dg/dt, |dg/dt|, arm_mask</text>
+  <text x="60" y="432" class="font body">全局双臂协同 4D（单臂自动置零）：</text>
+  <text x="60" y="449" class="mono">- max(v_L, v_R), max(|dg_L|, |dg_R|)</text>
+  <text x="60" y="466" class="mono">- |v_L - v_R|, d||p_L - p_R||/dt</text>
+  <text x="60" y="488" class="font body-sm">单臂机器人通过方差掩码自动屏蔽空臂，</text>
+  <text x="60" y="504" class="font body-sm">无需改代码直接兼容 Franka / WidowX 等本体</text>
+
+  <!-- Training Disentanglement Card -->
+  <rect x="50" y="538" width="224" height="122" rx="6" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.2"/>
+  <text x="60" y="556" class="font box-sub" style="fill:#B45309">训练级上下文与速度解耦（防剧本记忆）</text>
+  <text x="60" y="575" class="font body">1. 同步非线性变速（Time-Warping）</text>
+  <text x="60" y="591" class="font body-sm">   s in [0.75, 1.35] 同步拉伸视觉/运动/切点</text>
+  <text x="60" y="610" class="font body">2. 30D 运动学反事实跨任务边界拼接</text>
+  <text x="60" y="626" class="font body-sm">   平滑拼接任务 A 前窗与任务 B 后窗，</text>
+  <text x="60" y="642" class="font body-sm">   切断全局动作顺序记忆且零视频跳帧伪影</text>
+
+  <!-- Column 1: Stage 1 DiagnoseFACT (x=312..656, w=344) -->
+  <text x="318" y="122" class="font box-title">1. Stage-1：FACT 主干检测 + 4D 双重诊断 (10.83M)</text>
+
+  <!-- FACT Backbone Card -->
+  <rect x="312" y="132" width="344" height="224" rx="9" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="326" y="153" class="font box-title" style="fill:#0F766E">DiagnoseFACTStage1（CVPR'24 双向帧-动作交互）</text>
+
+  <rect x="326" y="164" width="150" height="44" rx="6" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="401" y="182" text-anchor="middle" class="font box-sub">VisualProj (18 x 256D)</text>
+  <text x="401" y="199" text-anchor="middle" class="font body-sm">LN + 2L MLP 视觉投影</text>
+
+  <rect x="488" y="164" width="154" height="44" rx="6" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1"/>
+  <text x="565" y="182" text-anchor="middle" class="font box-sub">ProprioFrameEncoder</text>
+  <text x="565" y="199" text-anchor="middle" class="font body-sm">30Hz-&gt;2Hz (v5.1 共享双臂DWT)</text>
+
+  <rect x="326" y="218" width="316" height="34" rx="6" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.1"/>
+  <text x="484" y="239" text-anchor="middle" class="font box-sub" style="fill:#0F766E">4L 双向 FACTBlock（18 帧 &lt;-&gt; 8 Action Queries, d=256）</text>
+
+  <rect x="326" y="261" width="316" height="36" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="484" y="277" text-anchor="middle" class="font body">帧级边界头 + 亚帧偏移头 + 异方差尺度 log_sigma</text>
+  <text x="484" y="292" text-anchor="middle" class="font body-sm">1D 局部峰值 NMS（kernel=3）抽取 Q=9 候选槽位</text>
+
+  <!-- Stage 1 Outputs Row -->
+  <rect x="326" y="307" width="124" height="36" rx="6" fill="#0F766E"/>
+  <text x="388" y="329" text-anchor="middle" class="font white-title">粗提议 (t1, l1, c1)</text>
+
+  <rect x="460" y="307" width="102" height="36" rx="6" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="511" y="329" text-anchor="middle" class="mono">dec_q (9x256)</text>
+
+  <rect x="572" y="307" width="70" height="36" rx="6" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="607" y="329" text-anchor="middle" class="mono">cross_cos</text>
+
+  <!-- 4D Reliability Diagnostic Heads Card -->
+  <rect x="312" y="368" width="344" height="304" rx="9" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="326" y="389" class="font box-title" style="fill:#B45309">4D 可靠性诊断头（纠缠度即不确定度，Query 级打分）</text>
+
+  <!-- R_temp -->
+  <rect x="324" y="400" width="320" height="60" rx="6" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+  <text x="334" y="417" class="font box-sub" style="fill:#92400E">R_temp · 时频/过渡定位可靠性（纠缠宽度 w_k = sigma）</text>
+  <text x="334" y="434" class="font body-sm">R_temp = exp(-alpha * sigma)，由异方差 Laplace NLL 自监督</text>
+  <text x="334" y="449" class="font body-sm">配对单调排序损失约束 R_temp 与真实边界定位误差严格负相关</text>
+
+  <!-- R_vis -->
+  <rect x="324" y="468" width="320" height="64" rx="6" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+  <text x="334" y="485" class="font box-sub" style="fill:#B91C1C">R_vis · 偶然退化 x 认知 OOD 双重视觉可靠性</text>
+  <text x="334" y="502" class="font body-sm">• 偶然退化 R_vis_aleat：遮挡 / 噪声 / 黑帧退化监督</text>
+  <text x="334" y="518" class="font body-sm">• 认知偏移 R_vis_epist：32 个 DINO 球面原型距离 + cross_cos</text>
+
+  <!-- R_kin -->
+  <rect x="324" y="540" width="320" height="58" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="334" y="557" class="font box-sub" style="fill:#047857">R_kin · 运动学可靠性（假停顿 / 传感器失步诊断）</text>
+  <text x="334" y="574" class="font body-sm">融合帧特征、本体范数与跨模态对齐（v5.1 加原始差分/RMS 统计）</text>
+  <text x="334" y="589" class="font body-sm">识别遥操作犹豫冻结、高频传感器抖动与视动不同步</text>
+
+  <!-- R_sem -->
+  <rect x="324" y="606" width="320" height="54" rx="6" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
+  <text x="334" y="623" class="font box-sub" style="fill:#5B21B6">R_sem · 跨模态语义一致性可靠性</text>
+  <text x="334" y="640" class="font body-sm">结合帧特征、边界置信度与帧级视动余弦，定位语义歧义与重检</text>
+
+  <!-- Column 2: Routing & Symmetric Guard (x=682..914, w=232) -->
+  <text x="688" y="122" class="font box-title">2. 条件路由与对称仲裁</text>
+
+  <!-- Routing Card -->
+  <rect x="682" y="132" width="232" height="224" rx="9" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="696" y="153" class="font box-title">可靠性条件路由（Val 门控标定）</text>
+  <rect x="694" y="164" width="208" height="50" rx="6" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+  <text x="704" y="182" class="font box-sub" style="fill:#92400E">稀疏触发门控（按需省算力）</text>
+  <text x="704" y="201" class="mono">m_k = (c1 &gt; 0.05) &amp; (R_k &lt; tau_k)</text>
+
+  <rect x="694" y="222" width="208" height="48" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="704" y="240" class="font box-sub">可学习软门控权重</text>
+  <text x="704" y="259" class="mono">w_k = sig(s_k*(1-R_k)+b_k) * m_k</text>
+
+  <rect x="694" y="278" width="208" height="66" rx="6" fill="#FEFCE8" stroke="#FEF08A" stroke-width="1"/>
+  <text x="704" y="296" class="font body-sm">• 全高分样本：0 次专科调用 (Skip)</text>
+  <text x="704" y="313" class="font body-sm">• 单维低分：仅激活对应解耦专科</text>
+  <text x="704" y="330" class="font body-sm">• 全缓冲区 Val 门控：不降才更新阈值</text>
+
+  <!-- Symmetric Guard Card -->
+  <rect x="682" y="368" width="232" height="304" rx="9" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="696" y="389" class="font box-title" style="fill:#B91C1C">双模态对称仲裁与补漏守卫</text>
+
+  <rect x="694" y="400" width="208" height="84" rx="6" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+  <text x="704" y="418" class="font box-sub" style="fill:#991B1B">1) 强视觉失效 / 强 OOD 接管</text>
+  <text x="704" y="434" class="mono">mean(R_vis) &lt; theta_vis_fb</text>
+  <text x="704" y="451" class="font body-sm">• 屏蔽视觉专科 (kin/sem) 防误杀</text>
+  <text x="704" y="467" class="font body-sm">• 切纯 30Hz 独立提议 (t_prop, l_prop)</text>
+
+  <rect x="694" y="492" width="208" height="80" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="704" y="510" class="font box-sub" style="fill:#047857">2) 强运动学失效抑制（对称仲裁）</text>
+  <text x="704" y="526" class="mono">mean(R_kin) &lt; theta_kin_fb</text>
+  <text x="704" y="543" class="font body-sm">• 抑制本体专科，保留视觉主路</text>
+  <text x="704" y="559" class="font body-sm">• 双模态同低时按较低者优先仲裁</text>
+
+  <rect x="694" y="580" width="208" height="80" rx="6" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1"/>
+  <text x="704" y="598" class="font box-sub" style="fill:#C2410C">3) 中度低 R_vis 漏检补提议</text>
+  <text x="704" y="614" class="mono">c_prop &gt;= 0.65 &amp; |dt| &gt; 1.0s</text>
+  <text x="704" y="631" class="font body-sm">• 将高置信本体提议注入空槽位</text>
+  <text x="704" y="647" class="font body-sm">• 突破纯残差无法凭空新提议局限</text>
+
+  <!-- Column 3: Stage 2 Disentangled Specialists (x=942..1358, w=416) -->
+  <text x="948" y="122" class="font box-title">3. Stage-2：四维时序解耦轻量专科（总 1.82M，占 14.4%）</text>
+
+  <!-- Specialist 1: Temp -->
+  <rect x="942" y="132" width="416" height="122" rx="9" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="956" y="153" class="font box-title" style="font-size:12.2px">TemporalZoomInRefiner (0.18M) · 时频解耦</text>
+  <rect x="1272" y="139" width="74" height="18" rx="9" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+  <text x="1309" y="152" text-anchor="middle" class="font" style="font-size:10px;font-weight:700;fill:#92400E">R_temp 低</text>
+  <text x="956" y="172" class="font body">输入：t1 局部 +-2s (121 帧) 30Hz 30D EEF 不变量 + 相对时间坐标</text>
+  <text x="956" y="190" class="font body">解耦：3 层固定正交 1D Haar 小波 (DWT) 拆分低频趋势 cA + 高频瞬态 cD1~3</text>
+  <text x="956" y="208" class="font body-sm">物理先验：剥离毫秒级接触碰撞与夹爪闭合瞬态，专攻 F1@1 高精度卡点</text>
+  <text x="956" y="226" class="font body-sm" style="fill:#5B21B6;font-weight:600">输出：高频定位残差 (dt_temp, dl_temp)</text>
+
+  <!-- Specialist 2: Vis -->
+  <rect x="942" y="264" width="416" height="148" rx="9" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="956" y="285" class="font box-title" style="font-size:12.2px">ProprioDominantRefiner (0.86M) · 双臂解耦</text>
+  <rect x="1254" y="271" width="92" height="18" rx="9" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1300" y="284" text-anchor="middle" class="font badge-new-txt">R_vis 低 / OOD</text>
+  <text x="956" y="304" class="font body">输入：全窗 9s (270 帧) 纯 30Hz 30D EEF（零视觉依赖，跨任务/跨本体泛化）</text>
+  <text x="956" y="322" class="font body">解耦：共享权重左右臂 13D Haar-TCN + 双臂异步散度 E_bimanual 门控融合</text>
+  <rect x="954" y="332" width="190" height="68" rx="6" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
+  <text x="964" y="349" class="font box-sub" style="fill:#5B21B6">(A) 残差修正分支</text>
+  <text x="964" y="366" class="font body-sm">Cross-Attn + 局部运动上下文</text>
+  <text x="964" y="384" class="mono">-&gt; (dt_vis, dl_vis)</text>
+  <rect x="1156" y="332" width="190" height="68" rx="6" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+  <text x="1166" y="349" class="font box-sub" style="fill:#B91C1C">(B) 独立提议分支</text>
+  <text x="1166" y="366" class="font body-sm">2L Decoder (9 锚点 0.08..0.92)</text>
+  <text x="1166" y="384" class="mono">-&gt; (t_prop, l_prop)</text>
+
+  <!-- Specialist 3: Kin -->
+  <rect x="942" y="422" width="416" height="118" rx="9" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="956" y="443" class="font box-title" style="font-size:12.2px">VisualStateChangeVerifier (0.31M) · 相位核验</text>
+  <rect x="1272" y="429" width="74" height="18" rx="9" fill="#D1FAE5" stroke="#059669" stroke-width="1"/>
+  <text x="1309" y="442" text-anchor="middle" class="font" style="font-size:10px;font-weight:700;fill:#065F46">R_kin 低</text>
+  <text x="956" y="462" class="font body">解耦：学习可变形视动相位偏移 delta_t in [-1.5s, +1.5s] 重采样 DINOv3</text>
+  <text x="956" y="480" class="font body">结构：核验前后 7 帧 2Hz 视觉余弦 / L2 状态差分 + 局部时序 Conv1d</text>
+  <text x="956" y="498" class="font body-sm">物理先验：校验停顿前后物体状态是否真正改变，滤除遥操作假停顿（零样本通用）</text>
+  <text x="956" y="516" class="font body-sm" style="fill:#5B21B6;font-weight:600">输出：假停顿抑制残差 (dt_kin, dl_kin)</text>
+
+  <!-- Specialist 4: Sem -->
+  <rect x="942" y="550" width="416" height="122" rx="9" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="956" y="571" class="font box-title" style="font-size:12.2px">CrossModalCoherenceRefiner (0.47M) · 集合消歧</text>
+  <rect x="1272" y="557" width="74" height="18" rx="9" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1"/>
+  <text x="1309" y="570" text-anchor="middle" class="font badge-tag-txt">R_sem 低</text>
+  <text x="956" y="590" class="font body">输入：相位对齐后 5 帧 2Hz 视觉 + 31 帧 30Hz 运动 + Query 间距/置信排名</text>
+  <text x="956" y="608" class="font body">结构：跨 Q=9 候选槽位的 2 层 Set Transformer Encoder</text>
+  <text x="956" y="626" class="font body-sm">物理先验：对齐视动超前/滞后时差，抑制相邻重复提议（可微软 NMS）</text>
+  <text x="956" y="644" class="font body-sm" style="fill:#5B21B6;font-weight:600">输出：集合消歧残差 (dt_sem, dl_sem)</text>
+
+  <!-- Column 4: Fusion & Final Output (x=1384..1582, w=198) -->
+  <text x="1390" y="122" class="font box-title">4. 融合与最终输出</text>
+
+  <rect x="1384" y="132" width="198" height="540" rx="9" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.6" filter="url(#shadow)"/>
+
+  <rect x="1396" y="148" width="174" height="148" rx="7" fill="#EEF2FF" stroke="#A5B4FC" stroke-width="1.2"/>
+  <text x="1483" y="168" text-anchor="middle" class="font box-title" style="fill:#3730A3">加权残差融合</text>
+  <text x="1483" y="191" text-anchor="middle" class="mono">t' = clip(t1 + Sum w_k dt_k)</text>
+  <text x="1483" y="211" text-anchor="middle" class="mono">l' = l1 + Sum w_k*dl_k</text>
+  <text x="1483" y="231" text-anchor="middle" class="mono">c' = sigmoid(l')</text>
+  <text x="1483" y="255" text-anchor="middle" class="font body-sm" style="fill:#4338CA">均衡背景抑制</text>
+  <text x="1483" y="271" text-anchor="middle" class="mono" style="fill:#4338CA">eos_coef_stage2 = 0.50</text>
+  <text x="1483" y="287" text-anchor="middle" class="font body-sm">修正 4x 贝叶斯假阳性偏移</text>
+
+  <rect x="1396" y="316" width="174" height="156" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.2"/>
+  <text x="1483" y="336" text-anchor="middle" class="font box-title" style="fill:#991B1B">对称守卫接管 / 补漏</text>
+  <text x="1406" y="358" class="font body-sm">• 强视觉失效 / 强 OOD：</text>
+  <text x="1414" y="375" class="font body-sm">切纯本体 (t_prop, l_prop)</text>
+  <text x="1406" y="397" class="font body-sm">• 强运动学失效：</text>
+  <text x="1414" y="414" class="font body-sm">抑制本体，保全视觉主路</text>
+  <text x="1406" y="436" class="font body-sm">• 中度低 R_vis：</text>
+  <text x="1414" y="453" class="font body-sm">高置信本体提议注入空槽</text>
+
+  <rect x="1396" y="492" width="174" height="162" rx="8" fill="#4338CA"/>
+  <text x="1483" y="518" text-anchor="middle" class="font white-title">最终自动标注输出</text>
+  <text x="1483" y="542" text-anchor="middle" class="font white-body">精准切点 (t_final, c_final)</text>
+  <text x="1483" y="562" text-anchor="middle" class="font white-body">+ 4D 逐候选可靠性诊断</text>
+  <text x="1483" y="582" text-anchor="middle" class="font white-body">+ 双臂异步与相位纠缠度</text>
+  <line x1="1414" y1="598" x2="1552" y2="598" stroke="#818CF8" stroke-width="1"/>
+  <text x="1483" y="618" text-anchor="middle" class="font white-body" style="font-weight:700">严格对齐 RoboSegNet 指标</text>
+  <text x="1483" y="638" text-anchor="middle" class="font white-body" style="font-size:10px">F1@1/2/4/6 · mAP · Seg50 · Edit</text>
+
+  <!-- Main Horizontal Flow Arrows in Section A -->
+  <!-- Col 0 -> Col 1 -->
+  <path d="M 286 196 L 312 196" fill="none" stroke="#2563EB" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <path d="M 286 356 L 300 356 L 300 186 L 312 186" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arr-emerald)"/>
+  <!-- Stage 1 -> Reliability Heads -->
+  <path d="M 484 356 L 484 368" fill="none" stroke="#D97706" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <!-- Stage 1 -> Col 2 Routing -->
+  <path d="M 656 244 L 682 244" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+  <!-- Reliability Heads -> Col 2 Guard & Routing -->
+  <path d="M 656 500 L 682 500" fill="none" stroke="#DC2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <path d="M 656 430 L 669 430 L 669 275 L 682 275" fill="none" stroke="#D97706" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+  <!-- Col 2 -> 4 Specialists (Fan-out Bus) -->
+  <path d="M 914 236 L 928 236 L 928 192 L 942 192" fill="none" stroke="#7C3AED" stroke-width="1.8" marker-end="url(#arr-purple)"/>
+  <path d="M 928 236 L 928 336 L 942 336" fill="none" stroke="#7C3AED" stroke-width="1.8" marker-end="url(#arr-purple)"/>
+  <path d="M 928 336 L 928 480 L 942 480" fill="none" stroke="#7C3AED" stroke-width="1.8" marker-end="url(#arr-purple)"/>
+  <path d="M 928 480 L 928 610 L 942 610" fill="none" stroke="#7C3AED" stroke-width="1.8" marker-end="url(#arr-purple)"/>
+  <!-- Specialists -> Col 4 Fusion (Fan-in Bus) -->
+  <path d="M 1358 192 L 1371 192 L 1371 222 L 1384 222" fill="none" stroke="#7C3AED" stroke-width="1.8" marker-end="url(#arr-purple)"/>
+  <path d="M 1358 336 L 1371 336 L 1371 222" fill="none" stroke="#7C3AED" stroke-width="1.8"/>
+  <path d="M 1358 480 L 1371 480 L 1371 222" fill="none" stroke="#7C3AED" stroke-width="1.8"/>
+  <path d="M 1358 610 L 1371 610 L 1371 222" fill="none" stroke="#7C3AED" stroke-width="1.8"/>
+  <!-- Guard -> Col 4 Guard Box (routed cleanly at y=684) -->
+  <path d="M 798 672 L 798 690 L 1483 690 L 1483 672" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arr-red)"/>
+  <rect x="1080" y="681" width="166" height="16" rx="4" fill="#FEF2F2"/>
+  <text x="1163" y="693" text-anchor="middle" class="font bus-label" style="fill:#DC2626">对称守卫与独立提议接管线</text>
+
+  <!-- Bottom Modality Buses inside Section A -->
+  <path d="M 162 260 L 162 267 L 296 267 L 296 710 L 1148 710 L 1148 672" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#arr-blue)"/>
+  <rect x="466" y="701" width="268" height="17" rx="4" fill="#EFF6FF"/>
+  <text x="600" y="713" text-anchor="middle" class="font bus-label" style="fill:#1D4ED8">2 Hz 密视觉总线 (18 x 1024D -&gt; kin / sem)</text>
+
+  <path d="M 162 672 L 162 730 L 1220 730 L 1220 672" fill="none" stroke="#059669" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#arr-emerald)"/>
+  <rect x="456" y="721" width="290" height="17" rx="4" fill="#ECFDF5"/>
+  <text x="601" y="733" text-anchor="middle" class="font bus-label" style="fill:#047857">30 Hz 30D EEF 总线 (270 x 30D -&gt; temp / vis / sem)</text>
+
+  <!-- ======================================================================= -->
+  <!-- SECTION B: UNIFIED OPTIMAL 0-SHOT -> FEW-SHOT CLOSED LOOP               -->
+  <!-- ======================================================================= -->
+  <rect x="24" y="762" width="1572" height="314" rx="12" fill="#FFFDF7" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="40" y="788" class="font sec-title">B. 跨任务 / 跨本体「开箱即用 (0-Shot) -&gt; 极少样本统一最优闭环 (Few-Shot)」</text>
+  <rect x="598" y="774" width="176" height="18" rx="9" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="686" y="787" text-anchor="middle" class="font badge-new-txt">零任务 ID · 全预算统一最优</text>
+
+  <!-- Step 1 -->
+  <rect x="38" y="802" width="224" height="236" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" filter="url(#shadow)"/>
+  <text x="52" y="823" class="font box-title">1. 源域一次预训练</text>
+  <text x="52" y="843" class="font body">• 数据：AgiBot 72 任务训练</text>
+  <text x="52" y="860" class="font body">• 统一 30D EEF + 2Hz DINOv3</text>
+  <text x="52" y="877" class="font body">• 训练 10.83M FACT + 1.82M 专科</text>
+  <text x="52" y="894" class="font body">• 拟合 32 个 DINO 球面原型统计量</text>
+  <text x="52" y="911" class="font body-sm">  （用于无监督 OOD 认知偏移基线）</text>
+  <rect x="50" y="932" width="200" height="92" rx="6" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+  <text x="150" y="952" text-anchor="middle" class="font box-sub" style="fill:#0F766E">4.6x 轻量化 + 跨本体通用</text>
+  <text x="150" y="972" text-anchor="middle" class="font body-sm">仅 12.65M 参数，彻底替代 56M</text>
+  <text x="150" y="989" text-anchor="middle" class="font body-sm">DETR + FAST，零改代码即可迁移</text>
+  <text x="150" y="1006" text-anchor="middle" class="font body-sm">至单臂/双臂任意新机器人数据</text>
+
+  <!-- Step 2 -->
+  <rect x="288" y="802" width="218" height="236" rx="9" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.4" filter="url(#shadow)"/>
+  <text x="302" y="823" class="font box-title">2. 目标新域 0-Shot 诊断</text>
+  <text x="302" y="843" class="font body">• 输入：未见 OOD 无标轨迹池 U</text>
+  <text x="302" y="860" class="font body">• 零人工标注跑一遍 Stage-1 + 2</text>
+  <text x="302" y="877" class="font body">• 产出每窗/每轨迹 4D 可靠性得分</text>
+  <text x="302" y="894" class="font body">• 提取单位化 DINO 轨迹均值向量</text>
+  <rect x="300" y="916" width="194" height="108" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="397" y="936" text-anchor="middle" class="font box-sub" style="fill:#1D4ED8">K = 0 纯开箱即用（零漂移）</text>
+  <text x="397" y="955" text-anchor="middle" class="font body-sm">• 禁用无锚点盲目自训练</text>
+  <text x="397" y="972" text-anchor="middle" class="font body-sm">• 15-OOD 零样本 F1@2 = 0.489</text>
+  <text x="397" y="989" text-anchor="middle" class="font body-sm">• 领先 FACT (0.361) +12.7 pp</text>
+  <text x="397" y="1006" text-anchor="middle" class="font body-sm">• 领先 RoboSegNet (0.309) +18.0 pp</text>
+
+  <!-- Step 3: Three-way Unsupervised Partition (x=532..966, w=434) -->
+  <rect x="532" y="802" width="434" height="72" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.4"/>
+  <text x="546" y="821" class="font box-sub" style="fill:#065F46">A. 双阶段共识高纯度伪标签（Top-20% 窗口 + 预算自适应衰减）</text>
+  <text x="546" y="839" class="font body-sm">• 剔除 0.35~0.80 模糊窗，要求 Stage-2 (&gt;=0.80) 与 Stage-1 (&gt;=0.55) 1s 内一致</text>
+  <text x="546" y="856" class="font body-sm">• 伪标签质量 +8.1 pp；权重在 K=0 与 K&gt;=50 归零，0&lt;K&lt;50 按 0.35/(1+K/10) 衰减</text>
+
+  <rect x="532" y="884" width="434" height="66" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="546" y="903" class="font box-sub" style="fill:#92400E">B. 单维 / 部分维度低分窗口（0-Shot 即时条件修复）</text>
+  <text x="546" y="921" class="font body-sm">• 路由至对应物理先验解耦专科即时精修（无需目标域人工标注）</text>
+  <text x="546" y="938" class="font body-sm">• 强视觉退化 / 强 OOD 自动触发对称仲裁，切纯本体独立提议防崩盘</text>
+
+  <rect x="532" y="960" width="434" height="78" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="546" y="979" class="font box-sub" style="fill:#B91C1C">C. 无监督多样性 x 4D 不可靠度主动采样（K 条人工精标）</text>
+  <text x="546" y="997" class="font body-sm">• 在单位化 DINO 空间做 (1 + 0.5*unrel_norm) 加权贪心最远点采样</text>
+  <text x="546" y="1014" class="font body-sm">• 完全不依赖任务 ID，K=5/10/20/50 覆盖率由 2/3/4/7 跃升至 5/9/14/15 满覆盖</text>
+  <text x="546" y="1030" class="font body-sm">• 彻底消除“任务扎堆”导致的随机与主动交替最优现象</text>
+
+  <!-- Step 4: Lightweight Specialist Adaptation -->
+  <rect x="992" y="802" width="286" height="236" rx="9" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1006" y="823" class="font box-title" style="fill:#5B21B6">3. 极轻量专科闭环适配 (K-Shot)</text>
+  <text x="1006" y="844" class="font body">• 冻结 10.83M Stage-1 FACT 主干</text>
+  <text x="1006" y="860" class="font body-sm">  保住 4D 诊断校准与真实误差分布</text>
+  <text x="1006" y="879" class="font body">• 仅微调 1.82M 专科 + 门控权重</text>
+  <text x="1006" y="898" class="font body">• 均衡负样本权重 eos_coef_stage2 = 0.50</text>
+  <text x="1006" y="914" class="font body-sm">  抑制假阳性，拉升 F1@2 与 Seg-F1@50</text>
+  <text x="1006" y="933" class="font body">• CosineAnnealingLR + 同步变速增广</text>
+  <rect x="1004" y="948" width="262" height="76" rx="6" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
+  <text x="1135" y="968" text-anchor="middle" class="font box-sub" style="fill:#5B21B6">全缓冲区 Val 门控阈值重标定</text>
+  <text x="1135" y="986" text-anchor="middle" class="font body-sm">同步快照 routing_thresholds 与双</text>
+  <text x="1135" y="1002" text-anchor="middle" class="font body-sm">fallback 阈值，仅当 Val 指标不降时</text>
+  <text x="1135" y="1018" text-anchor="middle" class="font body-sm">生效，确保零退化稳定收敛</text>
+
+  <!-- Step 5: Verified Gains -->
+  <rect x="1304" y="802" width="278" height="236" rx="9" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1318" y="823" class="font box-title">4. 15-OOD 实测数据效率产出</text>
+  <rect x="1316" y="835" width="254" height="106" rx="6" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+  <text x="1326" y="853" class="font box-sub" style="fill:#B91C1C">相对 FACT (10.6M 全量微调) 优势</text>
+  <text x="1326" y="872" class="font body-sm">• K=0：F1@2 = 0.489 (+12.7 pp)</text>
+  <text x="1326" y="889" class="font body-sm">• K=5：F1@2 = 0.523 (+16.2 pp)</text>
+  <text x="1326" y="906" class="font body-sm">• K=10 (4.2%)：F1@2 = 0.544 (+9.7 pp)</text>
+  <text x="1326" y="923" class="font body-sm">• K=240：F1@2 = 0.611 (+5.4 pp)</text>
+
+  <rect x="1316" y="951" width="254" height="74" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1326" y="970" class="font box-sub">核心论文结论</text>
+  <text x="1326" y="988" class="font body-sm">• 仅标 10 条轨迹即逼近 240 条 FACT</text>
+  <text x="1326" y="1004" class="font body-sm">  (0.544 vs 0.557)，省约 24x 人工成本</text>
+  <text x="1326" y="1020" class="font body-sm">• 全预算 mAP / Seg50 稳定压制对照</text>
+
+  <!-- Arrows in Section B -->
+  <path d="M 262 920 L 288 920" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+  <path d="M 506 860 L 520 860 L 520 838 L 532 838" fill="none" stroke="#059669" stroke-width="1.8" marker-end="url(#arr-emerald)"/>
+  <path d="M 506 917 L 532 917" fill="none" stroke="#D97706" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+  <path d="M 506 975 L 520 975 L 520 999 L 532 999" fill="none" stroke="#DC2626" stroke-width="1.8" marker-end="url(#arr-red)"/>
+
+  <path d="M 966 838 L 979 838 L 979 885 L 992 885" fill="none" stroke="#059669" stroke-width="1.8" marker-end="url(#arr-emerald)"/>
+  <path d="M 966 999 L 979 999 L 979 950 L 992 950" fill="none" stroke="#DC2626" stroke-width="1.8" marker-end="url(#arr-red)"/>
+  <path d="M 1278 920 L 1304 920" fill="none" stroke="#7C3AED" stroke-width="2" marker-end="url(#arr-purple)"/>
+
+  <!-- Closed-loop Feedback Arrow at bottom of Section B -->
+  <path d="M 1135 1038 L 1135 1058 L 397 1058 L 397 1038" fill="none" stroke="#7C3AED" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arr-purple)"/>
+  <rect x="646" y="1048" width="234" height="18" rx="4" fill="#F5F3FF"/>
+  <text x="763" y="1061" text-anchor="middle" class="font bus-label" style="fill:#5B21B6">重标全量目标池 U（自举迭代闭环）</text>
+</svg>
